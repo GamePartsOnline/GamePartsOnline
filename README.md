@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/GamePartsOnline/Portfolio-Callisto/main/assets/images/logo/logo-cllisto.png" alt="Logo Callisto Arts" width="150">
+  <img src="https://raw.githubusercontent.com/GamePartsOnline/Portfolio-Callisto/main/public/assets/images/logo/logo-cllisto.png" alt="Logo Callisto Arts" width="150">
 
-  # Frédérique Charton — CALLISTO
+  # Frédérique Charton · CALLISTO
 
-  **Gérante & graphiste chez GPO SARL · Artiste numérique · Développeuse full-stack & IA en formation · [Demoscener](https://demozoo.org/sceners/57855/)**
+  **Gérante & graphiste chez GPO SARL · Artiste numérique · Développeuse full-stack & IA · [Demoscener](https://demozoo.org/sceners/57855/)**
 
-  <img src="./assets/callisto-eye.jpg" alt="Œuvre numérique originale de Callisto — regard reflétant un paysage parisien incandescent" width="100%">
+  <img src="./assets/callisto-eye.jpg" alt="Œuvre numérique originale de Callisto : regard reflétant un paysage parisien incandescent" width="100%">
 
   <sub>Œuvre originale de CALLISTO · Original artwork by CALLISTO</sub>
 
@@ -13,9 +13,10 @@
 
   [Français](#fr) · [English](#en)
 
-  [![Portfolio](https://img.shields.io/badge/Portfolio-Callisto_Arts-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.callistoarts.com/)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-Callisto_Arts-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://callistoarts.com/)
+  [![MockUp3D](https://img.shields.io/badge/MockUp3D_C3-Studio_3D-F8485E?style=for-the-badge)](https://mockup3d.gposarl.com/)
   [![GPO SARL](https://img.shields.io/badge/GPO_SARL-Arcade_&_Flippers-E11D48?style=for-the-badge)](https://www.gposarl.com/)
-  [![Graph2Print](https://img.shields.io/badge/Graph2Print-Design_&_Print-0EA5E9?style=for-the-badge)](https://www.graph2print.com/)
+  [![Graph2Print](https://img.shields.io/badge/Graph2Print-Design_&_Print-0EA5E9?style=for-the-badge)](https://graph2print.com/)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Frédérique_Charton-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/charton-fr%C3%A9d%C3%A9rique-676a424b/?locale=fr)
   [![Behance](https://img.shields.io/badge/Behance-Callisto_Artwork-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/CallistoArtwork)
 </div>
@@ -32,23 +33,28 @@ Je travaille à l’intersection du **design graphique**, de l’**illustration*
 
 Depuis 2012, je dirige **GPO SARL**, entreprise spécialisée dans la vente, la location, la réparation et la restauration de flippers, bornes d’arcade et jeux événementiels. J’y assure également la communication visuelle, la création graphique et la rénovation esthétique des machines.
 
-Avec **Graph2Print**, je développe des projets de création graphique et d’impression personnalisée : identité visuelle, supports promotionnels, stickers, marquage et décors sur mesure.
+Avec **Graph2Print**, je développe des projets de création graphique et d’impression personnalisée : identité visuelle, supports promotionnels, stickers, marquage, sublimation et décors sur mesure.
 
 ## Compétences
 
-**Développement web**
+**Développement web & logiciel**
 
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
 ![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-`Ruby on Rails` · `SQL & Active Record` · `Sinatra` · `API` · `tests & TDD` · `déploiement` · `Agile & Kanban`
+`Astro 5` · `React` · `TypeScript` · `Three.js` · `Node.js` · `Express` · `SQLite` · `Ruby on Rails` · `OpenAPI 3.1` · `Rust` · `Docker`
 
 **Design, image & vidéo**
 
@@ -60,9 +66,9 @@ Avec **Graph2Print**, je développe des projets de création graphique et d’im
 ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 
-`UX/UI` · `accessibilité` · `responsive design` · `illustration` · `digital painting` · `pixel art` · `paintover` · `montage vidéo` · `impression numérique`
+`UX/UI` · `accessibilité` · `responsive design` · `illustration` · `digital painting` · `pixel art` · `paintover` · `montage vidéo` · `impression numérique` · `PAO`
 
-**Outils principaux :** Illustrator, Photoshop, InDesign, Fresco et Canva.<br>
+**Outils principaux :** Illustrator, Photoshop, InDesign, Fresco, VersaWorks et Canva.<br>
 **Notions :** Premiere Pro et After Effects.
 
 **IA & workflows créatifs**
@@ -75,42 +81,44 @@ Avec **Graph2Print**, je développe des projets de création graphique et d’im
 
 ## Activités actuelles
 
-- **GPO SARL** — gérance, communication visuelle, rénovation graphique de flippers et jeux, animations événementielles.
-- **Graph2Print** — création graphique, impression numérique et production personnalisée.
-- **The Hacking Project** — parcours intensif de 450 heures en développement web full-stack, Ruby on Rails et JavaScript, suivi de février à mars 2026.
-- **Callisto Arts** — illustration, art numérique, vidéo, IA créative et productions demoscene.
+- **GPO SARL** : gérance, communication visuelle, rénovation graphique de flippers et jeux, animations événementielles.
+- **Graph2Print** : création graphique, impression numérique, sublimation et production personnalisée.
+- **Développement web & 3D** : conception d’applications métier et de studios 3D interactifs (Astro, React, TypeScript, Three.js, Node.js).
+- **Callisto Arts** : illustration, art numérique, vidéo, IA créative et productions demoscene.
 
 ## Services
 
 - Identité visuelle, illustration et direction artistique.
 - UX/UI et création d’interfaces web responsives.
-- Impression numérique, stickers, marquage et décors personnalisés avec **Graph2Print**.
+- Impression numérique, stickers, sublimation, signalétique et décors personnalisés avec **Graph2Print**.
 - Rénovation graphique de flippers et bornes d’arcade avec **GPO SARL**.
 - Prototypage et workflows créatifs assistés par IA.
 
 ## Projets sélectionnés
 
-- [**Callisto Arts**](https://portfolio.callistoarts.com/) — portfolio artistique interactif : galerie JSON, filtres, lightbox, vidéo, mode nuit et accessibilité.
-- [**MoodboardAI**](https://github.com/GamePartsOnline/vibecoding-ia-tool) — assistant de direction artistique générant palettes, typographies et variables CSS à partir d’un brief.
-- [**THP-003-DOM**](https://github.com/GamePartsOnline/THP-003-DOM) — exercices pratiques de manipulation du DOM en JavaScript.
+- [**Callisto Arts**](https://callistoarts.com/) ([GitHub](https://github.com/GamePartsOnline/Portfolio-Callisto)) : portfolio artistique interactif sous Astro 5 et TypeScript (galerie JSON, filtres, lightbox avec liens et galeries, lecteur audio, bilingue FR/EN).
+- [**MockUp3D C3**](https://mockup3d.gposarl.com/) ([GitHub](https://github.com/GamePartsOnline/mockup3D)) : application web de personnalisation 3D temps réel (Three.js, Node.js, Vite) conçue pour Graph2Print / GPO SARL (showroom interactif, studio simplifié/expert, export BAT).
+- **Pilote (GPO SARL)** : interface web métier full-stack (React, TypeScript, Express, SQLite) pour le pilotage des dossiers, interventions, tournées et catalogue.
+- [**MoodboardAI**](https://github.com/GamePartsOnline/vibecoding-ia-tool) : assistant de direction artistique générant palettes, typographies et variables CSS à partir d’un brief.
 
 ## Formations & certifications
 
-- **The Hacking Project** — formation intensive de 450 heures en développement web full-stack, du 3 février au 27 mars 2026, préparant au bloc 2 du titre Développeur Web.
-- **MJM Graphics Design** — InDesign, Premiere Pro et After Effects, 2023–2024.
-- **Formation Adobe Illustrator** — MJM Graphic Design Paris, 42 heures, de juillet à octobre 2023 ; parcours associé à l’ICDL « Édition d’images ».
-- **Certificat « Infographie : InDesign »** — School Online University, obtenu le 8 juillet 2023 dans le cadre d’une formation financée par le CPF.
-- **Formation Photoshop — parcours Concepteur designer UI** — EXPERTAIDE, d’avril à juillet 2022.
-- **Certification TOSA Illustrator** — parcours CPF Tuto.com de 185 heures, proposé par WEECAST, 2021.
+- **Anthropic Academy (2026)** : certification *Maîtrise de l’IA : Modèles & Fondamentaux* (modèle 4D).
+- **The Hacking Project (2026)** : formation intensive de 450 heures en développement web full-stack (février à mars 2026), préparant au bloc 2 du titre Développeur Web.
+- **MJM Graphics Design (2023–2024)** : InDesign, Premiere Pro et After Effects.
+- **Formation Adobe Illustrator (2023)** : MJM Graphic Design Paris (42 heures, parcours associé à l’ICDL « Édition d’images »).
+- **Certificat « Infographie : InDesign » (2023)** : School Online University.
+- **Formation Photoshop : Concepteur designer UI (2022)** : EXPERTAIDE.
+- **Certification TOSA Illustrator (2021)** : parcours Tuto.com / WEECAST (185 heures).
 
 ## Parcours créatif
 
 - Graphiste active dans la **demoscene** depuis 2015, avec plus de 66 productions.
-- Plusieurs classements internationaux en graphisme, animation et photographie.
+- Plusieurs classements internationaux en graphisme, animation et photographie (1re place à Assembly Winter Online, Inércia, Rsync…).
 - Gérante de **GPO SARL** depuis 2012.
 
 <div align="center">
-  <a href="https://portfolio.callistoarts.com/#contact"><strong>Disponible pour une collaboration artistique, graphique ou web</strong></a>
+  <a href="https://callistoarts.com/#contact"><strong>Disponible pour une collaboration artistique, graphique ou web</strong></a>
 </div>
 
 ---
@@ -125,23 +133,28 @@ I work at the intersection of **graphic design**, **illustration**, **web develo
 
 Since 2012, I have managed **GPO SARL**, a company specializing in the sale, rental, repair, and restoration of pinball machines, arcade cabinets, and event games. I also oversee its visual communication, graphic production, and the cosmetic restoration of machines.
 
-Through **Graph2Print**, I develop custom graphic design and print projects, including visual identities, promotional materials, stickers, signage, and bespoke decorations.
+Through **Graph2Print**, I develop custom graphic design and print projects, including visual identities, promotional materials, sublimation, stickers, signage, and bespoke decorations.
 
 ## Skills
 
-**Web development**
+**Web & software development**
 
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
 ![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-`Ruby on Rails` · `SQL & Active Record` · `Sinatra` · `APIs` · `testing & TDD` · `deployment` · `Agile & Kanban`
+`Astro 5` · `React` · `TypeScript` · `Three.js` · `Node.js` · `Express` · `SQLite` · `Ruby on Rails` · `OpenAPI 3.1` · `Rust` · `Docker`
 
 **Design, visual arts & video**
 
@@ -153,9 +166,9 @@ Through **Graph2Print**, I develop custom graphic design and print projects, inc
 ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 
-`UX/UI` · `accessibility` · `responsive design` · `illustration` · `digital painting` · `pixel art` · `paintover` · `video editing` · `digital printing`
+`UX/UI` · `accessibility` · `responsive design` · `illustration` · `digital painting` · `pixel art` · `paintover` · `video editing` · `digital printing` · `DTP`
 
-**Main tools:** Illustrator, Photoshop, InDesign, Fresco, and Canva.<br>
+**Main tools:** Illustrator, Photoshop, InDesign, Fresco, VersaWorks, and Canva.<br>
 **Basic knowledge:** Premiere Pro and After Effects.
 
 **AI & creative workflows**
@@ -168,42 +181,44 @@ Through **Graph2Print**, I develop custom graphic design and print projects, inc
 
 ## Current work
 
-- **GPO SARL** — company management, visual communication, graphic restoration of pinball machines and games, event entertainment.
-- **Graph2Print** — graphic design, digital printing, and custom production.
-- **The Hacking Project** — intensive 450-hour full-stack web development programme focused on Ruby on Rails and JavaScript, undertaken from February to March 2026.
-- **Callisto Arts** — illustration, digital art, video, creative AI, and demoscene productions.
+- **GPO SARL**: company management, visual communication, graphic restoration of pinball machines and games, event entertainment.
+- **Graph2Print**: graphic design, digital printing, sublimation, and custom production.
+- **Web & 3D development**: business web applications and real-time 3D customization tools (Astro, React, TypeScript, Three.js, Node.js).
+- **Callisto Arts**: illustration, digital art, video, creative AI, and demoscene productions.
 
 ## Services
 
 - Visual identity, illustration, and art direction.
 - UX/UI and responsive web interface design.
-- Digital printing, stickers, signage, and custom decorations with **Graph2Print**.
+- Digital printing, sublimation, stickers, signage, and custom decorations with **Graph2Print**.
 - Graphic restoration of pinball machines and arcade cabinets with **GPO SARL**.
 - AI-assisted prototyping and creative workflows.
 
 ## Selected projects
 
-- [**Callisto Arts**](https://portfolio.callistoarts.com/) — interactive art portfolio featuring a JSON-powered gallery, filters, lightbox, video, dark mode, and accessibility.
-- [**MoodboardAI**](https://github.com/GamePartsOnline/vibecoding-ia-tool) — art-direction assistant generating color palettes, typography suggestions, and CSS variables from a creative brief.
-- [**THP-003-DOM**](https://github.com/GamePartsOnline/THP-003-DOM) — practical JavaScript DOM manipulation exercises.
+- [**Callisto Arts**](https://callistoarts.com/) ([GitHub](https://github.com/GamePartsOnline/Portfolio-Callisto)): interactive art portfolio built with Astro 5 and TypeScript (JSON-powered gallery, filters, lightbox with links and galleries, audio player, bilingual FR/EN).
+- [**MockUp3D C3**](https://mockup3d.gposarl.com/) ([GitHub](https://github.com/GamePartsOnline/mockup3D)): real-time 3D product customization studio and showroom (Three.js, Node.js, Vite) built for Graph2Print / GPO SARL.
+- **Pilote (GPO SARL)**: full-stack business web app (React, TypeScript, Express, SQLite) for managing jobs, field interventions, routes, and catalog.
+- [**MoodboardAI**](https://github.com/GamePartsOnline/vibecoding-ia-tool): art-direction assistant generating color palettes, typography suggestions, and CSS variables from a creative brief.
 
 ## Education & certifications
 
-- **The Hacking Project** — intensive 450-hour full-stack web development programme, February 3 to March 27, 2026, preparing for Block 2 of the Web Developer professional title.
-- **MJM Graphics Design** — InDesign, Premiere Pro, and After Effects, 2023–2024.
-- **Adobe Illustrator training** — MJM Graphic Design Paris, 42 hours, July to October 2023; programme associated with the ICDL “Image Editing” certification.
-- **“Infographie : InDesign” certificate** — School Online University, earned on July 8, 2023 through a CPF-funded training programme.
-- **Photoshop training — UI Designer programme** — EXPERTAIDE, April to July 2022.
-- **TOSA Illustrator certification** — 185-hour CPF training programme from Tuto.com, offered by WEECAST, 2021.
+- **Anthropic Academy (2026)**: *AI Fluency: Framework & Foundations* (4D model).
+- **The Hacking Project (2026)**: intensive 450-hour full-stack web development programme (February to March 2026), preparing for Block 2 of the Web Developer professional title.
+- **MJM Graphics Design (2023–2024)**: InDesign, Premiere Pro, and After Effects.
+- **Adobe Illustrator training (2023)**: MJM Graphic Design Paris (42 hours, ICDL “Image Editing” track).
+- **“Infographie : InDesign” certificate (2023)**: School Online University.
+- **Photoshop training: UI Designer programme (2022)**: EXPERTAIDE.
+- **TOSA Illustrator certification (2021)**: Tuto.com / WEECAST (185 hours).
 
 ## Creative background
 
 - Active **demoscene** graphic artist since 2015, with more than 66 productions.
-- Multiple international rankings in graphics, animation, and photography competitions.
+- Multiple international rankings in graphics, animation, and photography competitions (1st places at Assembly Winter Online, Inércia, Rsync…).
 - Manager of **GPO SARL** since 2012.
 
 <div align="center">
-  <a href="https://portfolio.callistoarts.com/#contact"><strong>Available for artistic, graphic design, and web collaborations</strong></a>
+  <a href="https://callistoarts.com/#contact"><strong>Available for artistic, graphic design, and web collaborations</strong></a>
   <br><br>
   <sub>Building bridges between art, technology, and AI.</sub>
 </div>
