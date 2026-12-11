@@ -14,9 +14,9 @@
   [Français](#fr) · [English](#en)
 
   [![Portfolio](https://img.shields.io/badge/Portfolio-Callisto_Arts-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://callistoarts.com/)
-  [![MockUp3D](https://img.shields.io/badge/MockUp3D_C3-Studio_3D-F8485E?style=for-the-badge)](https://mockup3d.gposarl.com/)
-  [![GPO SARL](https://img.shields.io/badge/GPO_SARL-Arcade_&_Flippers-E11D48?style=for-the-badge)](https://www.gposarl.com/)
   [![Graph2Print](https://img.shields.io/badge/Graph2Print-Design_&_Print-0EA5E9?style=for-the-badge)](https://graph2print.com/)
+  [![GPO SARL](https://img.shields.io/badge/GPO_SARL-Arcade_&_Flippers-E11D48?style=for-the-badge)](https://www.gposarl.com/)
+  [![MockUp3D](https://img.shields.io/badge/MockUp3D_C3-Studio_3D-F8485E?style=for-the-badge)](https://mockup3d.gposarl.com/)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Frédérique_Charton-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/charton-fr%C3%A9d%C3%A9rique-676a424b/?locale=fr)
   [![Behance](https://img.shields.io/badge/Behance-Callisto_Artwork-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/CallistoArtwork)
 </div>
@@ -33,13 +33,14 @@ Je travaille à l’intersection du **design graphique**, de l’**illustration*
 
 Depuis 2012, je dirige **GPO SARL**, entreprise spécialisée dans la vente, la location, la réparation et la restauration de flippers, bornes d’arcade et jeux événementiels. J’y assure également la communication visuelle, la création graphique et la rénovation esthétique des machines.
 
-Avec **Graph2Print**, je développe des projets de création graphique et d’impression personnalisée : identité visuelle, supports promotionnels, stickers, marquage, sublimation et décors sur mesure.
+Avec **Graph2Print** ([graph2print.com](https://graph2print.com/)), je conçois et produis des projets de création graphique et d’impression personnalisée : identité visuelle, sublimation, stickers die-cut, marquage véhicules, signalétique grand format, gravure CNC et décors d’arcade sur mesure.
 
 ## Compétences
 
 **Développement web & logiciel**
 
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
@@ -47,6 +48,8 @@ Avec **Graph2Print**, je développe des projets de création graphique et d’im
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
 ![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
@@ -54,7 +57,7 @@ Avec **Graph2Print**, je développe des projets de création graphique et d’im
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-`Astro 5` · `React` · `TypeScript` · `Three.js` · `Node.js` · `Express` · `SQLite` · `Ruby on Rails` · `OpenAPI 3.1` · `Rust` · `Docker`
+`Astro 5` · `Tailwind CSS v4` · `React` · `TypeScript` · `Three.js` · `Node.js` · `Express` · `SQLite` · `IndexedDB` · `PWA` · `Nginx` · `Coolify` · `n8n` · `Ruby on Rails` · `OpenAPI 3.1` · `Rust` · `Docker`
 
 **Design, image & vidéo**
 
@@ -71,9 +74,9 @@ Avec **Graph2Print**, je développe des projets de création graphique et d’im
 **Outils principaux :** Illustrator, Photoshop, InDesign, Fresco, VersaWorks et Canva.<br>
 **Notions :** Premiere Pro et After Effects.
 
-**IA & workflows créatifs**
+**IA & automatisation**
 
-`IA générative` · `prompt engineering` · `prototypage assisté par IA` · `automatisation de contenus` · `Adobe Firefly` · `Obsidian`
+`IA générative` · `prompt engineering` · `prototypage assisté par IA` · `automatisation n8n` · `webhooks & API` · `Adobe Firefly` · `Obsidian`
 
 **Gestion & communication**
 
@@ -82,21 +85,23 @@ Avec **Graph2Print**, je développe des projets de création graphique et d’im
 ## Activités actuelles
 
 - **GPO SARL** : gérance, communication visuelle, rénovation graphique de flippers et jeux, animations événementielles.
-- **Graph2Print** : création graphique, impression numérique, sublimation et production personnalisée.
-- **Développement web & 3D** : conception d’applications métier et de studios 3D interactifs (Astro, React, TypeScript, Three.js, Node.js).
+- **Graph2Print** : création graphique, impression numérique grand format, sublimation et production personnalisée en atelier.
+- **Développement web & 3D** : sites vitrines et catalogues performants, PWA hors-ligne, applications métier et studios 3D interactifs (Astro 5, Tailwind CSS v4, React, TypeScript, Three.js, Node.js, Coolify).
 - **Callisto Arts** : illustration, art numérique, vidéo, IA créative et productions demoscene.
 
 ## Services
 
 - Identité visuelle, illustration et direction artistique.
-- UX/UI et création d’interfaces web responsives.
+- UX/UI, création et refonte de sites web responsives optimisés SEO/GEO.
 - Impression numérique, stickers, sublimation, signalétique et décors personnalisés avec **Graph2Print**.
 - Rénovation graphique de flippers et bornes d’arcade avec **GPO SARL**.
-- Prototypage et workflows créatifs assistés par IA.
+- Prototypage, automatisation n8n et workflows créatifs assistés par IA.
 
 ## Projets sélectionnés
 
+- [**Graph2Print**](https://graph2print.com/) : site vitrine, catalogue sur devis (54 produits, 8 pôles de services), planche de stickers interactive, caisse de marché PWA hors-ligne sécurisée et synchronisée sur Coolify (Astro 5, Tailwind CSS v4, Node.js, Nginx, n8n).
 - [**Callisto Arts**](https://callistoarts.com/) ([GitHub](https://github.com/GamePartsOnline/Portfolio-Callisto)) : portfolio artistique interactif sous Astro 5 et TypeScript (galerie JSON, filtres, lightbox avec liens et galeries, lecteur audio, bilingue FR/EN).
+- [**La Croisée des Arts**](https://lacroiseedesarts.gposarl.com/) ([GitHub](https://github.com/GamePartsOnline/La-X-des-arts)) : plateforme de cours de dessin et graphisme, fiches métiers et parcours stagiaire.
 - [**MockUp3D C3**](https://mockup3d.gposarl.com/) ([GitHub](https://github.com/GamePartsOnline/mockup3D)) : application web de personnalisation 3D temps réel (Three.js, Node.js, Vite) conçue pour Graph2Print / GPO SARL (showroom interactif, studio simplifié/expert, export BAT).
 - **Pilote (GPO SARL)** : interface web métier full-stack (React, TypeScript, Express, SQLite) pour le pilotage des dossiers, interventions, tournées et catalogue.
 - [**MoodboardAI**](https://github.com/GamePartsOnline/vibecoding-ia-tool) : assistant de direction artistique générant palettes, typographies et variables CSS à partir d’un brief.
@@ -133,13 +138,14 @@ I work at the intersection of **graphic design**, **illustration**, **web develo
 
 Since 2012, I have managed **GPO SARL**, a company specializing in the sale, rental, repair, and restoration of pinball machines, arcade cabinets, and event games. I also oversee its visual communication, graphic production, and the cosmetic restoration of machines.
 
-Through **Graph2Print**, I develop custom graphic design and print projects, including visual identities, promotional materials, sublimation, stickers, signage, and bespoke decorations.
+Through **Graph2Print** ([graph2print.com](https://graph2print.com/)), I design and produce custom graphic and print projects: visual identities, sublimation, die-cut stickers, vehicle wraps, large-format signage, and bespoke arcade artwork.
 
 ## Skills
 
 **Web & software development**
 
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
@@ -147,6 +153,8 @@ Through **Graph2Print**, I develop custom graphic design and print projects, inc
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
 ![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
@@ -154,7 +162,7 @@ Through **Graph2Print**, I develop custom graphic design and print projects, inc
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-`Astro 5` · `React` · `TypeScript` · `Three.js` · `Node.js` · `Express` · `SQLite` · `Ruby on Rails` · `OpenAPI 3.1` · `Rust` · `Docker`
+`Astro 5` · `Tailwind CSS v4` · `React` · `TypeScript` · `Three.js` · `Node.js` · `Express` · `SQLite` · `IndexedDB` · `PWA` · `Nginx` · `Coolify` · `n8n` · `Ruby on Rails` · `OpenAPI 3.1` · `Rust` · `Docker`
 
 **Design, visual arts & video**
 
@@ -171,9 +179,9 @@ Through **Graph2Print**, I develop custom graphic design and print projects, inc
 **Main tools:** Illustrator, Photoshop, InDesign, Fresco, VersaWorks, and Canva.<br>
 **Basic knowledge:** Premiere Pro and After Effects.
 
-**AI & creative workflows**
+**AI & automation**
 
-`generative AI` · `prompt engineering` · `AI-assisted prototyping` · `content automation` · `Adobe Firefly` · `Obsidian`
+`generative AI` · `prompt engineering` · `AI-assisted prototyping` · `n8n automation` · `webhooks & APIs` · `Adobe Firefly` · `Obsidian`
 
 **Management & communication**
 
@@ -182,21 +190,23 @@ Through **Graph2Print**, I develop custom graphic design and print projects, inc
 ## Current work
 
 - **GPO SARL**: company management, visual communication, graphic restoration of pinball machines and games, event entertainment.
-- **Graph2Print**: graphic design, digital printing, sublimation, and custom production.
-- **Web & 3D development**: business web applications and real-time 3D customization tools (Astro, React, TypeScript, Three.js, Node.js).
+- **Graph2Print**: graphic design, large-format digital printing, sublimation, and custom workshop production.
+- **Web & 3D development**: high-performance showcase and catalog websites, offline-capable PWAs, business web apps, and real-time 3D customization tools (Astro 5, Tailwind CSS v4, React, TypeScript, Three.js, Node.js, Coolify).
 - **Callisto Arts**: illustration, digital art, video, creative AI, and demoscene productions.
 
 ## Services
 
 - Visual identity, illustration, and art direction.
-- UX/UI and responsive web interface design.
+- UX/UI and responsive web interface design with SEO/GEO optimization.
 - Digital printing, sublimation, stickers, signage, and custom decorations with **Graph2Print**.
 - Graphic restoration of pinball machines and arcade cabinets with **GPO SARL**.
-- AI-assisted prototyping and creative workflows.
+- AI-assisted prototyping, n8n automation, and creative workflows.
 
 ## Selected projects
 
+- [**Graph2Print**](https://graph2print.com/): showcase website, quote-based catalog (54 products, 8 service hubs), interactive die-cut sticker board, and secured offline-first market POS PWA with online Coolify sync (Astro 5, Tailwind CSS v4, Node.js, Nginx, n8n).
 - [**Callisto Arts**](https://callistoarts.com/) ([GitHub](https://github.com/GamePartsOnline/Portfolio-Callisto)): interactive art portfolio built with Astro 5 and TypeScript (JSON-powered gallery, filters, lightbox with links and galleries, audio player, bilingual FR/EN).
+- [**La Croisée des Arts**](https://lacroiseedesarts.gposarl.com/) ([GitHub](https://github.com/GamePartsOnline/La-X-des-arts)): drawing and graphic design learning platform, career sheets, and trainee roadmap.
 - [**MockUp3D C3**](https://mockup3d.gposarl.com/) ([GitHub](https://github.com/GamePartsOnline/mockup3D)): real-time 3D product customization studio and showroom (Three.js, Node.js, Vite) built for Graph2Print / GPO SARL.
 - **Pilote (GPO SARL)**: full-stack business web app (React, TypeScript, Express, SQLite) for managing jobs, field interventions, routes, and catalog.
 - [**MoodboardAI**](https://github.com/GamePartsOnline/vibecoding-ia-tool): art-direction assistant generating color palettes, typography suggestions, and CSS variables from a creative brief.
