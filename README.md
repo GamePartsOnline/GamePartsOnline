@@ -107,7 +107,17 @@ Avec **Graph2Print** ([graph2print.com](https://graph2print.com/)), je conçois 
 
 ## Formations & certifications
 
-- **Anthropic Academy (2026)** : certification *Maîtrise de l’IA : Modèles & Fondamentaux* (modèle 4D).
+- **Anthropic / Claude Academy (nov.–déc. 2026)** — 10 certifications obtenues :
+  - *Claude 101*
+  - *AI Fluency: Framework and Foundations* (modèle 4D)
+  - *AI Capabilities and Limitations*
+  - *AI Fluency for Creative Work*
+  - *Introduction to Subagents*
+  - *Building Effective Human-Agent Teams*
+  - *Deploying Claude Enterprise with Confidence*
+  - *AI Fluency for Educators* ([vérifier](https://academy.claude.com/verify/13281f99ffbc99af18a2e714cc7c019c))
+  - *AI Fluency for Small Businesses* ([vérifier](https://academy.claude.com/verify/00e1d39c614c4b3d2361e50837d4d03c))
+  - *Claude Code 101* ([vérifier](https://academy.claude.com/verify/e2cb51d8c8d3cace03f7cf9d90a5dbc5))
 - **The Hacking Project (2026)** : formation intensive de 450 heures en développement web full-stack (février à mars 2026), préparant au bloc 2 du titre Développeur Web.
 - **MJM Graphics Design (2023–2024)** : InDesign, Premiere Pro et After Effects.
 - **Formation Adobe Illustrator (2023)** : MJM Graphic Design Paris (42 heures, parcours associé à l’ICDL « Édition d’images »).
@@ -211,7 +221,17 @@ Through **Graph2Print** ([graph2print.com](https://graph2print.com/)), I design 
 
 ## Education & certifications
 
-- **Anthropic Academy (2026)**: *AI Fluency: Framework & Foundations* (4D model).
+- **Anthropic / Claude Academy (Nov.–Dec. 2026)** — 10 certifications completed:
+  - *Claude 101*
+  - *AI Fluency: Framework and Foundations* (4D model)
+  - *AI Capabilities and Limitations*
+  - *AI Fluency for Creative Work*
+  - *Introduction to Subagents*
+  - *Building Effective Human-Agent Teams*
+  - *Deploying Claude Enterprise with Confidence*
+  - *AI Fluency for Educators* ([verify](https://academy.claude.com/verify/13281f99ffbc99af18a2e714cc7c019c))
+  - *AI Fluency for Small Businesses* ([verify](https://academy.claude.com/verify/00e1d39c614c4b3d2361e50837d4d03c))
+  - *Claude Code 101* ([verify](https://academy.claude.com/verify/e2cb51d8c8d3cace03f7cf9d90a5dbc5))
 - **The Hacking Project (2026)**: intensive 450-hour full-stack web development programme (February to March 2026), preparing for Block 2 of the Web Developer professional title.
 - **MJM Graphics Design (2023–2024)**: InDesign, Premiere Pro, and After Effects.
 - **Adobe Illustrator training (2023)**: MJM Graphic Design Paris (42 hours, ICDL “Image Editing” track).
